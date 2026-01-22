@@ -1,0 +1,12 @@
+{
+  "name": "happy-dom-apostrophe-bug",
+  "version": "1.0.0",
+  "description": "Reproduction of querySelector bug with apostrophes in attribute values",
+  "type": "module",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "happy-dom": "^15.11.7"
+  }
+}
